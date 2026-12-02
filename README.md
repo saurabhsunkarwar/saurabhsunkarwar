@@ -29,7 +29,7 @@
 ## 🚀 Featured Analytics & Strategy Projects
 
 ### 📈 Behavioral User & Trader Personality Clustering
-* **Repo:** [`Trader-Profiling-Personality-Clustering`](https://github.com/saurabhsunkarwar/Trader-Profiling-Personality-Clustering) | **[Live Streamlit App](https://streamlit.app)**
+* **Repo:** [`Trader-Profiling-Personality-Clustering`](https://github.com/saurabhsunkarwar/Trader-Profiling-Personality-Clustering)
 * **Focus:** Applied unsupervised machine learning (K-Means & PCA) to segment user behavior into distinct personas (*Aggressive, Conservative, Erratic, Moderate*), deployed via an interactive web app to guide tailored product engagement.
 * **Stack:** Python, Scikit-Learn, Pandas, Streamlit
 
