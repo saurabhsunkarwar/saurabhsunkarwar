@@ -2,14 +2,14 @@
 
 **Data & BI Analyst | SQL, Power BI, Python & Excel**  
 📍 Pune, Maharashtra, India  
-🎯 Experienced in turning operational datasets into structured reporting models, ETL pipelines, KPI dashboards, and root-cause analysis (RCA) to improve data accuracy.
+*Most data problems aren’t tool problems—they’re translation problems.* I’m comfortable on both sides: writing SQL and Python to untangle messy operational data, and working with stakeholders to turn it into BRDs, KPI dashboards, and decisions people actually trust.
 
 ---
 
 ### 📊 Impact Highlights
-- **AI & Data Quality:** Evaluated multimodal datasets and Generative AI outputs, running RCA on edge-case discrepancies and maintaining strong quality across initial audit checks.
-- **BI & User Segmentation:** Co-developed Power BI dashboards with DAX and Power Query, and built K-Means clustering models in Python on 50,000+ records to segment user behavior.
-- **ETL & Data Reconciliation:** Built Apache Spark and SQL ETL pipelines and delivered SQL-based MIS reports for 5+ stakeholders.
+- **ETL & Data Reconciliation:** Built Apache Spark & SQL ETL pipelines, automated cross-source reconciliation, and delivered MIS reporting for recurring executive reviews.
+- **BI & User Segmentation:** Co-developed Power BI dashboards (DAX, Power Query) and segmented 50,000+ user records in Python using K-Means clustering.
+- **AI & Data Quality:** Evaluated Generative AI & multimodal outputs with structured root-cause analysis (RCA), alongside authoring BRDs, PIDs, and UAT workflows.
 
 ---
 
@@ -42,9 +42,8 @@
 
 ---
 
-### ♟ Beyond the Dashboards
-- **FIDE-Rated Chess Player** (Standard: 1541 | Rapid: 1522) — Focused on strategy and multi-step decision trees.
-- **Cricket & Music** — Recreational cricketer and acoustic guitar/ukulele player.
+### ♟ Off the Clock
+FIDE-rated chess player who thinks in trade-offs, weekend cricketer, and acoustic guitar/ukulele player.
 
 ### 📫 Let's Connect
 - **LinkedIn:** [linkedin.com/in/saurabhsunkarwar](https://linkedin.com/in/saurabhsunkarwar)
