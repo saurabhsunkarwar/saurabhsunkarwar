@@ -8,9 +8,9 @@
 ---
 
 ## 📊 Impact Highlights
-* **AI & Data Quality:** Maintained a **100% accuracy score** evaluating Generative AI / LLM responses and analytical edge cases (Micro1).
-* **BI & User Segmentation:** Accelerated executive decision cycles by **20%** via Star Schema Power BI modeling and segmented **50,000+ user records** using K-Means clustering (Enigma Holdings).
-* **Data Engineering & Reporting:** Reduced ETL processing time by **25%** and improved stakeholder reporting efficiency by **30%** using SQL and Apache Spark (Aligned Automation).
+* **AI & Data Quality:** Maintained a **100% accuracy score** evaluating Generative AI / LLM responses and analytical edge cases.
+* **BI & User Segmentation:** Accelerated executive decision cycles by **20%** via Star Schema Power BI modeling and segmented **50,000+ user records** using K-Means clustering.
+* **Data Engineering & Reporting:** Reduced ETL processing time by **25%** and improved stakeholder reporting efficiency by **30%** using SQL and Apache Spark.
 
 ---
 
