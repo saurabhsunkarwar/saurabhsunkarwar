@@ -7,9 +7,9 @@
 ---
 
 ### 📊 Impact Highlights
-- **AI & Data Quality:** Evaluated multimodal datasets and Generative AI outputs at Micro1, running RCA on edge-case discrepancies and maintaining strong quality across initial audit checks.
+- **AI & Data Quality:** Evaluated multimodal datasets and Generative AI outputs, running RCA on edge-case discrepancies and maintaining strong quality across initial audit checks.
 - **BI & User Segmentation:** Co-developed Power BI dashboards with DAX and Power Query, and built K-Means clustering models in Python on 50,000+ records to segment user behavior.
-- **ETL & Data Reconciliation:** Built Apache Spark and SQL ETL pipelines and delivered SQL-based MIS reports for 5+ stakeholders at Aligned Automation.
+- **ETL & Data Reconciliation:** Built Apache Spark and SQL ETL pipelines and delivered SQL-based MIS reports for 5+ stakeholders.
 
 ---
 
