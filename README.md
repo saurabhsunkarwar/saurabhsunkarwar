@@ -1,60 +1,51 @@
 # 👋 Hi, I'm Saurabh Sunkarwar
 
-### **Product & Data Analyst | Turning User Behavior & Telemetry into Product Decisions**
-
-📍 Based in Pune, Maharashtra, India  
-🎯 Focused on **Product Analytics, Behavioral Segmentation, KPI Modeling, and Pricing Strategy** across SaaS, AI-powered products, and fast-moving digital platforms.
-
----
-
-## 📊 Impact Highlights
-* **AI & Data Quality:** Maintained a **100% accuracy score** evaluating Generative AI / LLM responses and analytical edge cases.
-* **BI & User Segmentation:** Accelerated executive decision cycles by **20%** via Star Schema Power BI modeling and segmented **50,000+ user records** using K-Means clustering.
-* **Data Engineering & Reporting:** Reduced ETL processing time by **25%** and improved stakeholder reporting efficiency by **30%** using SQL and Apache Spark.
+**Data & BI Analyst | SQL, Power BI, Python & Excel**  
+📍 Pune, Maharashtra, India  
+🎯 Experienced in turning operational datasets into structured reporting models, ETL pipelines, KPI dashboards, and root-cause analysis (RCA) to improve data accuracy.
 
 ---
 
-## 🛠 Core Analytics & Strategy Stack
+### 📊 Impact Highlights
+- **AI & Data Quality:** Evaluated multimodal datasets and Generative AI outputs at Micro1, running RCA on edge-case discrepancies and maintaining strong quality across initial audit checks.
+- **BI & User Segmentation:** Co-developed Power BI dashboards with DAX and Power Query, and built K-Means clustering models in Python on 50,000+ records to segment user behavior.
+- **ETL & Data Reconciliation:** Built Apache Spark and SQL ETL pipelines and delivered SQL-based MIS reports for 5+ stakeholders at Aligned Automation.
 
+---
+
+### 🛠 Core Tech Stack
 | Domain | Tools & Methodologies |
 | :--- | :--- |
-| **Product & Behavioral Analytics** | Funnel & Cohort Analysis, User Segmentation (K-Means, PCA), Root-Cause Analysis (RCA), AI/LLM Output Evaluation |
-| **BI & Executive Storytelling** | Microsoft Power BI (DAX, Power Query, Star Schema), Looker Studio, Automated KPI Tracking |
-| **Data & Querying** | SQL (SQL Server, MySQL, SQLite — CTEs, Window Functions, Data Profiling, Multi-Schema Architecture) |
-| **Pricing & Financial Modeling** | Microsoft Certified Excel Expert (Power Pivot, What-If Analysis, Sensitivity & Margin Simulations) |
-| **Programming & Cloud** | Python (Pandas, NumPy, Scikit-Learn, Streamlit), JSON, Apache Spark, Microsoft Azure, GCP |
+| **Databases & BI** | SQL (SQL Server, MySQL — CTEs, Window Functions, Reconciliation), Power BI (DAX, Power Query, Data Modeling), Excel (Power Pivot, VLOOKUP, What-If Analysis) |
+| **Programming & Data Eng** | Python (Pandas, NumPy, Scikit-Learn, OpenCV), JSON, ETL Pipelines, Apache Spark, Microsoft Azure (DP-900), Azure Databricks, Git/GitHub |
+| **Business & QA Analysis** | BRDs, PIDs, User Stories & Acceptance Criteria, Root-Cause Analysis (RCA), UAT, Process Mapping, Agile/Scrum (Jira) |
 
 ---
 
-## 🚀 Featured Analytics & Strategy Projects
+### 🚀 Featured Projects
 
-### 📈 Behavioral User & Trader Personality Clustering
-* **Repo:** [`Trader-Profiling-Personality-Clustering`](https://github.com/saurabhsunkarwar/Trader-Profiling-Personality-Clustering)
-* **Focus:** Applied unsupervised machine learning (K-Means & PCA) to segment user behavior into distinct personas (*Aggressive, Conservative, Erratic, Moderate*), deployed via an interactive web app to guide tailored product engagement.
-* **Stack:** Python, Scikit-Learn, Pandas, Streamlit
+**1. Real-Time Telemetry & JSON Event Pipeline** (`realtime-video-analytics-pipeline`)
+- Built an ingestion pipeline converting live detection streams into structured JSON payloads and SQL Server tables for operational tracking and auditing, paired with interactive Power BI views.
+- **Stack:** Python, OpenCV, YOLOv8, SQL Server, JSON, Power BI
 
-### 🗄 Enterprise Multi-Schema SQL Analytics
-* **Repo:** [`insightx-corp-sql-analytics`](https://github.com/saurabhsunkarwar/insightx-corp-sql-analytics)
-* **Focus:** Architected a 4-schema relational database environment (`Sales`, `HR`, `Operations`, `Mobility`) solving complex cohort retention, SLA compliance, and data-quality auditing queries.
-* **Stack:** Microsoft SQL Server, T-SQL, SSMS
+**2. Behavioral User Segmentation & Engagement Modeling** (`Trader-Profiling-Personality-Clustering`)
+- Applied unsupervised machine learning (K-Means & PCA) to segment user/trader behavior into distinct personas, deployed via an interactive Streamlit prototype to compare segment metrics.
+- **Stack:** Python (Scikit-Learn, Pandas), Streamlit, Excel
 
-### 🎥 Real-Time Edge Telemetry & JSON Event Streaming
-* **Repo:** [`realtime-video-analytics-pipeline`](https://github.com/saurabhsunkarwar/realtime-video-analytics-pipeline)
-* **Focus:** Built an automated ingestion pipeline capturing real-time detection events (~28.6 FPS) into structured JSON payloads and SQL Server tables for live operational tracking and drift auditing.
-* **Stack:** Python, YOLOv8, OpenCV, SQL Server, JSON
+**3. Enterprise Multi-Schema SQL Analytics** (`insightx-corp-sql-analytics`)
+- Architected a 4-schema relational database environment (Sales, HR, Operations, Mobility) solving cohort retention, SLA compliance, and data-quality auditing queries using CTEs and window functions.
+- **Stack:** Microsoft SQL Server, T-SQL, SSMS
 
-### 🎮 Dynamic Pricing & Monetization Simulator *(In Progress)*
-* **Focus:** Interactive Excel sensitivity engine and Power BI dashboard modeling user conversion, churn elasticity, and platform margin across tiered pricing structures.
-* **Stack:** Advanced MS Excel, Power BI (DAX), SQL
+**4. LogiTrack: Supply Chain & Delivery Optimization** (`LogiTrack-Supply-Chain-Optimization`)
+- End-to-end supply chain analytics project optimizing logistics performance and identifying carrier delivery delays using Python (Pandas) and SQL (CTEs & Window Functions).
+- **Stack:** Python (Pandas), SQL
 
 ---
 
-## ♟ Beyond the Dashboards
-* **FIDE-Rated Chess Player** (Standard: 1541 | Rapid: 1522) — Passionate about game theory, competitive balance, and multi-step decision trees.
-* **Competitive Cricket & Music** — Active cricketer and acoustic guitar/ukulele player.
+### ♟ Beyond the Dashboards
+- **FIDE-Rated Chess Player** (Standard: 1541 | Rapid: 1522) — Focused on strategy and multi-step decision trees.
+- **Cricket & Music** — Recreational cricketer and acoustic guitar/ukulele player.
 
----
-
-## 📫 Let's Connect
-* **LinkedIn:** [linkedin.com/in/saurabhsunkarwar](https://www.linkedin.com/in/saurabhsunkarwar)
-* **Email:** sunkarwar.saurabh@gmail.com
+### 📫 Let's Connect
+- **LinkedIn:** [linkedin.com/in/saurabhsunkarwar](https://linkedin.com/in/saurabhsunkarwar)
+- **Email:** sunkarwar.saurabh@gmail.com
