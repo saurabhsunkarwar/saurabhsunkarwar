@@ -42,6 +42,7 @@
 **4. LogiTrack: Supply Chain & Delivery Optimization** ([LogiTrack-Supply-Chain-Optimization](https://github.com/saurabhsunkarwar/LogiTrack-Supply-Chain-Optimization))
 - End-to-end supply chain analytics project optimizing logistics performance and identifying carrier delivery delays using Python (Pandas) and SQL (CTEs & Window Functions).
 - **Stack:** Python (Pandas), SQL
+- Architecture: [Interactive Diagram (GitSkins)](https://www.gitskins.com/saurabhsunkarwar/LogiTrack-Supply-Chain-Optimization)
 
 ---
 
