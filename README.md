@@ -32,6 +32,7 @@
 **2. Behavioral User Segmentation & Engagement Modeling** ([Trader-Profiling-Personality-Clustering](https://github.com/saurabhsunkarwar/Trader-Profiling-Personality-Clustering))
 - Applied unsupervised machine learning (K-Means & PCA) to segment user/trader behavior into distinct personas, deployed via an interactive Streamlit prototype to compare segment metrics.
 - **Stack:** Python (Scikit-Learn, Pandas), Streamlit, Excel
+- Architecture: [Interactive Diagram (GitSkins)](https://www.gitskins.com/saurabhsunkarwar/Trader-Profiling-Personality-Clustering)
 
 **3. Enterprise Multi-Schema SQL Analytics** ([insightx-corp-sql-analytics](https://github.com/saurabhsunkarwar/insightx-corp-sql-analytics))
 - Architected a 4-schema relational database environment (Sales, HR, Operations, Mobility) solving cohort retention, SLA compliance, and data-quality auditing queries using CTEs and window functions.
