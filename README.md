@@ -27,6 +27,7 @@
 **1. Real-Time Telemetry & JSON Event Pipeline** ([realtime-video-analytics-pipeline](https://github.com/saurabhsunkarwar/realtime-video-analytics-pipeline))
 - Built an ingestion pipeline converting live detection streams into structured JSON payloads and SQL Server tables for operational tracking and auditing, paired with interactive Power BI views.
 - **Stack:** Python, OpenCV, YOLOv8, SQL Server, JSON, Power BI
+- Architecture: [Interactive Diagram (GitSkins)](https://www.gitskins.com/saurabhsunkarwar/realtime-video-analytics-pipeline)
 
 **2. Behavioral User Segmentation & Engagement Modeling** ([Trader-Profiling-Personality-Clustering](https://github.com/saurabhsunkarwar/Trader-Profiling-Personality-Clustering))
 - Applied unsupervised machine learning (K-Means & PCA) to segment user/trader behavior into distinct personas, deployed via an interactive Streamlit prototype to compare segment metrics.
